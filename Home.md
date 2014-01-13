@@ -13,6 +13,6 @@ One use-case that most developers will encounter is that of the end-user buildin
 
 The 'bootstrapData' option sets the fields that need to be preloaded. Note that the save event dumps JSON like so:
 
-  {"fields": [{"field_type": "date", "required": true, "label": "datum", "field_options": {}, "cid": "c2"}]}
+    {"fields": [{"field_type": "date", "required": true, "label": "datum", "field_options": {}, "cid": "c2"}]}
 
 So the round trip from save to load requires you to get the value for the 'fields' key.
