@@ -19,7 +19,7 @@ So the round trip from save to load requires you to get the value for the 'field
 
 ### Example 2: adding the 'name' attribute
 
-Form fields usually have a 'name' attribute. To enable editing this attribute on a form, instead of using the generated 'cid' attribute, alter the formbuilder template 'edit/common' ike so:
+Form fields usually have a 'name' attribute. To enable editing this attribute on a form, instead of using the generated 'cid' attribute, override the formbuilder template 'edit/common' like so:
 
     Formbuilder["templates"]["edit/common"] = function(obj) {
       obj || (obj = {});
@@ -37,3 +37,5 @@ Form fields usually have a 'name' attribute. To enable editing this attribute on
       }
       return __p
     };
+
+You can do this in your own JS files, after formbuilder.js has been loaded. When using jQuery for example 'jQuery.ready' is a nice place for it.
